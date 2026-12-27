@@ -1,0 +1,17 @@
+# sharp 0.32 fetches libvips in its install script; the others print banners, refresh metadata
+# the build does not need (gatsby) or ship prebuilt binaries
+allowBuilds:
+  '@parcel/watcher': false
+  core-js: false
+  core-js-pure: false
+  es5-ext: false
+  gatsby: false
+  gatsby-cli: false
+  lmdb: false
+  msgpackr-extract: false
+  sharp: true
+
+# gatsby misreads the NODE_PATH of pnpm 12 bin shims and then skips its own pnpm resolver for .cache
+extendNodePath: false
+
+saveExact: true
