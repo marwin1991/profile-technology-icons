@@ -50,7 +50,6 @@
     "gh-pages": "6.3.0"
   },
   "packageManager": "pnpm@12.31.0",
-  "engineStrict": true,
   "engines": {
     "pnpm": "12.31.0"
   }
