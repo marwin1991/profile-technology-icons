@@ -614,10 +614,8 @@ have any questions or issues, feel free to open an **issue** or comment directly
 
 - Fork this project and add improvents, after creating Pull Request I will be happy to merge it 😄
 
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/marwin1991/profile-technology-icons)
-
 <div align="center">
 
-[![Star History](https://api.lucabubi.me/chart?username=marwin1991&repository=profile-technology-icons)](https://github.com/lucabubi/star-history)
+[![Star History Chart](https://api.star-history.com/svg?repos=marwin1991/profile-technology-icons&type=Date)](https://www.star-history.com/#marwin1991/profile-technology-icons&Date)
 
 </div>
