@@ -26,4 +26,4 @@ minimumReleaseAgeExclude:
 # gatsby 5.16.2 needs node-html-parser 7, whose css-select 5 pulls domutils 3 with DoS advisories fixed only in 4.1.0;
 # remove once `pnpm why css-select` no longer lists a 5.x version
 overrides:
-  'css-select@5>domutils': 4.1.2
+  'css-select@5>domutils': 4.2.0
